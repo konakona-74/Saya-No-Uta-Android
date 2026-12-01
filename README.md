@@ -18,6 +18,9 @@ Current status:
 - [x] Save and load work
 - [x] Audio works
 - [x] Stable release available
+- [x] Ending 1
+- [x] Ending 2
+- [ ] Ending 3
 - [ ] Fully Playable
 - [ ] Fully Voiced
 - [ ] Working GUI
