@@ -20,12 +20,12 @@ Current status:
 - [x] Stable release available
 - [x] Ending 1
 - [x] Ending 2
-- [ ] Ending 3
-- [ ] Fully Playable
+- [x] Ending 3
+- [x] Fully Playable
 - [ ] Fully Voiced
-- [ ] Working GUI
+- [x] Working GUI
 - [x] Uncensored
-- [ ] All Functional Menus
+- [x] All Functional Menus
 
 ## Requirements
 - Android 5.0 Lollipop or newer
